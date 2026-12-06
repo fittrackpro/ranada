@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 
 const RESTAURANT_NAME = 'Hotel Ranada Shikrapur';
 const GOOGLE_REVIEW_LINK =
-  'https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID'; // <-- Apna Place ID
+  'https://search.google.com/local/writereview?placeid=ChIJm99yFADXwjsRhugEmHCq9x0'; // <-- Apna Place ID
 
 const FACE_MAP = {
   1: [4], 2: [0, 8], 3: [0, 4, 8], 4: [0, 2, 6, 8], 5: [0, 2, 4, 6, 8], 6: [0, 3, 6, 2, 5, 8]
